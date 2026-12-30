@@ -1,0 +1,10 @@
+version: "1"
+project: xform
+description: "Formulaires dynamiques et automatisations après soumission"
+
+maintainers:
+  - name: traoreera
+    github: traoreera
+    role: Lead Maintainer
+
+contributors: []

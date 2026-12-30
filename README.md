@@ -22,3 +22,8 @@ XForm expose des actions IPC pour manipuler les formulaires programmatiquement :
 - `src/main.py` : Point d'entrée FastAPI et gestion des routes publiques/privées.
 - `src/services/storage.py` : Gestion sécurisée du stockage de fichiers.
 - `data/demo/` : Exemple d'implémentation frontend utilisant le SDK.
+
+## Prérequis
+
+- Plugin `auth`.
+- Services `db`, `cache` et `ext.storage` : l'extension [extxstorage](https://github.com/xcore-team/extxstorage), à installer dans `extensions/xstorage`.

@@ -4,7 +4,7 @@ Revision ID: 0003
 Revises: 0002
 Create Date: 2026-06-23
 """
-from alembics import op
+from alembic import op
 import sqlalchemy as sa
 
 revision = "0003"
